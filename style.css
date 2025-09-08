@@ -1,0 +1,12 @@
+.header{
+    font-size: 23px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: purple;
+    text-align: center;
+}
+.para{
+    font-size: 14px;
+    text-align: center;
+    color: darkblue;
+}
